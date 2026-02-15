@@ -1,0 +1,11 @@
+# Dependency directories
+node_modules/
+dist/
+
+# Optional npm cache directory
+.npm
+
+# dotenv environment variables file
+.env
+.env.*
+!.env.example
